@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transflower store </title>
+
+</head>
+<body>
+    <h1>Transflower</h1>
+    <input type="text" id="txtName"/>
+    <button onclick="onSetData()">  set Data </button>
+    <hr>
+    <div id="result"></div>
+
+    <script>
+        function onSetData(){
+            if (typeof(Storage)!=="undefined"){
+                var txtinput=document.getElementById("txtName")
+
+            }
+            else{
+                var divId=document.getElementById("result");
+                divId.innerHTML="sorry"
+
+            }
+        }
+    </script>
+</body>
+</html>

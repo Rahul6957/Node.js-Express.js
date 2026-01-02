@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>paint Brush</title>
+</head>
+<body>
+<!-- canvas in HTML -->
+    <canvas id="canvas" width="300" height="300" style="background-color: rgb(240, 252, 252);" ></canvas>
+   
+   
+   
+   
+    <h1 style="color: brown;">Rahul Gayke</h1>
+    <p style="color: chartreuse;font-size: large;  font-family: 'Times New Roman', Times, serif;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit iste incidunt corrupti sapiente, velit at odio debitis officiis, vero autem fuga, molestias dolores suscipit quam ex natus ipsum ducimus est?</p>
+
+    <Script>
+    function drawline(){
+        var theCanvas=document.getElementById("canvas");
+        var context=theCanvas.getContext("2d");
+        context.beginPath();
+        context.moveTo(10,200);
+        context.lineTo(200,200);
+        context.stroke();
+    }
+    function drawRectangle(){
+        var theCanvas=document.getElementById("canvas");
+        var context=theCanvas.getContext("2d");
+        context.fillStyle
+    }
+
+
+
+          function drawRectangle(){
+        var theCanvas = document.getElementById("canvas");
+        var context = theCanvas.getContext("2d");
+
+        // Fill color
+        context.fillStyle = "yellow"; 
+        context.fillRect(50, 50, 100, 70); // x, y, width, height
+
+        // Border color
+        context.strokeStyle = "red"; 
+        context.strokeRect(50, 50, 100, 70);
+   
+          }
+    //drawline();
+    drawRectangle();
+    </Script>
+</body>
+</html>

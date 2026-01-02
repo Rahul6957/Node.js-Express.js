@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAHUL.com</title>
+    <script>"/Public/scripts/client.js"</script>
+</head>
+<body>
+    <a href="login.html">login</a>|<a href="register.html"></a>
+     <!-- is userName button -->
+   <input  id="username" type="text" value="Rahul Gayke">
+   <button onclick="onButtonClick()">Show Data</button>
+   <p id="para1">starting information</p>
+
+    <!-- is location button -->
+   <input id="Location" type="text" value="location">
+   <button onclick="showLocation()">show Data</button>
+   <p id="para2">information</p>
+
+<!-- is college Name button   -->
+ <input id="college" type="text" value="college">
+<button onclick="showcollege()">show Data</button>
+<p id="para3">college</p>
+
+<!-- Birth date button-->
+
+<input id="Birthday" type="date"  value="12-02-2004">
+<button onclick="ShowBirthday() " >show data</button>
+<p id="para4">Birthday</p>
+
+
+<script  > alert("Hello Rahul")</script>
+   <script>//UserName
+
+var ShowBirthday=function(){
+    var txtElement=document.getElementById("Birthday")
+    var data=txtElement.innerHTML=data;
+    var paraBirthday=document.getElementById("Para4")
+    paraBirthday.innerHTML=data;
+}
+    var onButtonClick=function(){
+         var txtElement=document.getElementById("username");
+    var data=txtElement.value;
+   
+
+    var paraElement=document.getElementById("para1");
+    paraElement.innerHTML=data;
+
+    }
+
+    //location 
+     var showLocation=function(){
+    var txtElement=document.getElementById("Location");
+    var data=txtElement.value;
+   
+    var paraElement=document.getElementById("para2")
+    paraElement.innerHTML=data;
+    }
+
+    // college
+    var showcollege=function(){
+    var txtElement=document.getElementById("college");
+    var data=txtElement.value;
+    var paraElement=document.getElementById("para3")
+    paraElement.innerHTML=data;
+
+    }
+   </script>
+
+
+
+
+
+
+
+
+    
+   
+</body>
+</html>
+
